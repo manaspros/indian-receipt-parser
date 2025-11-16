@@ -1,0 +1,194 @@
+================================================================================
+PROMPT FOR GEMINI - COMPREHENSIVE INDIAN VENDOR RESEARCH
+================================================================================
+
+Copy this entire prompt and paste it into Gemini:
+
+================================================================================
+
+I need a comprehensive list of the most popular brands, apps, and services used in India as of 2024-2025 for building an AI receipt parser. Please search the web and create a detailed document with the following:
+
+## CATEGORIES TO COVER:
+
+### 1. FOOD DELIVERY & DINING
+- Online food delivery apps (Zomato, Swiggy, etc.)
+- Fast food chains (McDonald's, KFC, Dominos, etc.)
+- Cloud kitchens and restaurant aggregators
+- Coffee chains (Starbucks, CCD, Blue Tokai, etc.)
+- Include both national and regional players
+
+### 2. QUICK COMMERCE & GROCERIES
+- 10-minute delivery apps (Blinkit, Zepto, etc.)
+- Online grocery platforms (BigBasket, etc.)
+- Instant grocery delivery
+- Traditional grocery apps
+- Include market share if available
+
+### 3. E-COMMERCE & SHOPPING
+- General e-commerce (Amazon, Flipkart, etc.)
+- Fashion (Myntra, Ajio, Meesho, etc.)
+- Electronics-focused platforms
+- Beauty & cosmetics (Nykaa, Purplle, etc.)
+- Furniture & home decor
+- Regional e-commerce platforms
+
+### 4. TRANSPORTATION
+- Ride-hailing (Ola, Uber, Rapido, etc.)
+- Auto/bike taxis
+- Car rentals
+- Public transport apps (metro, bus)
+- EV charging networks
+
+### 5. FINTECH & PAYMENTS
+- UPI apps (PhonePe, GooglePay, Paytm, etc.)
+- Digital wallets
+- BNPL (Buy Now Pay Later) services
+- Credit card apps
+- Investment platforms (Zerodha, Groww, etc.)
+
+### 6. HEALTHCARE
+- Online pharmacy (1mg, PharmEasy, Netmeds, etc.)
+- Telemedicine apps
+- Health insurance apps
+- Fitness apps with payments
+- Diagnostic lab apps
+
+### 7. ENTERTAINMENT
+- OTT platforms (Netflix, Hotstar, Prime, JioCinema, etc.)
+- Movie ticketing (BookMyShow, Paytm Movies, etc.)
+- Gaming platforms
+- Music streaming (Spotify, Gaana, JioSaavn, etc.)
+- Live events booking
+
+### 8. TRAVEL & HOSPITALITY
+- Flight/train booking (MakeMyTrip, Goibibo, IRCTC, etc.)
+- Hotel booking (OYO, Treebo, etc.)
+- Bus booking (RedBus, etc.)
+- Travel packages
+- Visa services
+
+### 9. TELECOM & UTILITIES
+- Telecom providers (Jio, Airtel, Vi, BSNL)
+- DTH services (Tata Play, Airtel Digital TV, etc.)
+- Electricity bill payment apps
+- Water/gas utilities
+- Broadband providers
+
+### 10. EDUCATION & LEARNING
+- EdTech platforms (BYJU's, Unacademy, PhysicsWallah, etc.)
+- Online course platforms
+- Skill learning apps
+- Coaching institutes with online payment
+- Certification platforms
+
+### 11. HOME SERVICES
+- Urban Company (beauty, repairs, cleaning)
+- Laundry services (Laundry Basket, etc.)
+- Milk delivery (Country Delight, etc.)
+- Water delivery
+- Pest control services
+
+### 12. MISCELLANEOUS
+- Fuel aggregators (Indian Oil, HPCL, BPCL)
+- Insurance providers
+- Newspaper subscriptions
+- Donation platforms
+- Subscription boxes
+
+## OUTPUT FORMAT REQUIRED:
+
+For each vendor, provide in this exact format:
+
+```
+VENDOR_NAME: [Official Name]
+CATEGORY: [Primary category]
+VARIATIONS: [Common name variations, abbreviations, misspellings]
+AVERAGE_AMOUNT: [Typical transaction amount in INR]
+POPULAR_IN: [Cities/regions if regional, or "Pan-India"]
+MARKET_SHARE: [If available - leader/challenger/niche]
+PAYMENT_METHODS: [UPI/Cards/Wallets/COD]
+FOUNDED: [Year, if relevant]
+NOTES: [Any special characteristics]
+```
+
+## EXAMPLE OF DESIRED OUTPUT:
+
+```
+VENDOR_NAME: Zomato
+CATEGORY: food_delivery
+VARIATIONS: zomato, ZOMATO, Zomato.com, zmato, Zomato Food Order
+AVERAGE_AMOUNT: 400
+POPULAR_IN: Pan-India
+MARKET_SHARE: Leader (46% market share with Swiggy)
+PAYMENT_METHODS: UPI, Cards, Wallets, COD
+FOUNDED: 2008
+NOTES: Also offers Zomato Gold subscription, operates in 500+ cities
+
+VENDOR_NAME: Blinkit
+CATEGORY: quick_commerce
+VARIATIONS: blinkit, BLINKIT, Grofers, Blinkit Instant
+AVERAGE_AMOUNT: 800
+POPULAR_IN: Metros and Tier-1 cities
+MARKET_SHARE: Leader (46% quick commerce market share)
+PAYMENT_METHODS: UPI, Cards, Wallets
+FOUNDED: 2013 (as Grofers), rebranded 2021
+NOTES: 10-minute delivery, owned by Zomato
+```
+
+## PRIORITIZATION:
+
+1. **Most Important:** Top 3-5 brands per category by market share/usage
+2. **Secondary:** Next 5-10 popular brands
+3. **Regional Players:** 2-3 strong regional brands per category if applicable
+4. **Emerging:** 1-2 fast-growing startups worth including
+
+## ADDITIONAL REQUIREMENTS:
+
+1. Include **user base numbers** if available (e.g., "50 million monthly active users")
+2. Note if service is **metro-only** vs **pan-India**
+3. Mention **unique features** (e.g., "subscription model", "10-min delivery")
+4. Flag if **recently shut down** or **merged** (to avoid including)
+5. Include **parent company** if acquired (e.g., "Blinkit - owned by Zomato")
+
+## SOURCES TO CHECK:
+
+- Latest market research reports (2024-2025)
+- App download rankings (Google Play, App Store)
+- News articles about Indian startups
+- Market share reports
+- Consumer surveys
+- Funding announcements (high funding = popular)
+
+## TARGET:
+
+**Aim for 150-200 total vendors** across all categories, prioritizing the most commonly used ones.
+
+## FINAL DELIVERABLE:
+
+Please organize the output as:
+
+1. **Summary section:** Total vendors per category
+2. **Detailed listing:** All vendors with full information
+3. **Quick reference table:** Name | Category | Avg Amount | Popularity
+4. **Trend insights:** Emerging categories, declining services
+5. **Regional breakdown:** North/South/East/West specific brands if any
+
+================================================================================
+
+This will help me build a comprehensive Indian receipt parser that covers the maximum number of real-world use cases. Thank you!
+
+================================================================================
+END OF PROMPT
+================================================================================
+
+INSTRUCTIONS FOR USE:
+1. Copy everything between "PROMPT FOR GEMINI" and "END OF PROMPT"
+2. Paste into Gemini (gemini.google.com)
+3. Wait for comprehensive response
+4. Save the output
+5. Share with me for integration into the model
+
+Expected Gemini output size: 5000-10000 words with 150-200 vendors
+
+This will give us a MUCH more comprehensive dataset than current 50 vendors!
+================================================================================

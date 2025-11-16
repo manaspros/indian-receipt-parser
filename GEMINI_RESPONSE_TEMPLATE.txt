@@ -1,0 +1,82 @@
+================================================================================
+TEMPLATE: How to Format Gemini's Response for Easy Integration
+================================================================================
+
+After you get Gemini's response, organize it like this for easy integration:
+
+## PYTHON DICTIONARY FORMAT:
+
+```python
+EXPANDED_INDIAN_VENDORS = {
+    # FOOD DELIVERY & DINING
+    "Zomato": {
+        "category": "dining",
+        "variations": ["zomato", "ZOMATO", "Zomato.com", "zmato"],
+        "avg_amount": 400,
+        "currency": "INR",
+        "region": "pan-india",
+        "market_position": "leader"
+    },
+
+    "Swiggy": {
+        "category": "dining",
+        "variations": ["swiggy", "SWIGGY", "Swiggy.in"],
+        "avg_amount": 450,
+        "currency": "INR",
+        "region": "pan-india",
+        "market_position": "leader"
+    },
+
+    # ... more vendors
+}
+```
+
+## QUICK CONVERSION GUIDE:
+
+From Gemini's output:
+```
+VENDOR_NAME: Blinkit
+CATEGORY: quick_commerce
+VARIATIONS: blinkit, BLINKIT, Grofers
+AVERAGE_AMOUNT: 800
+```
+
+To Python dict:
+```python
+"Blinkit": {
+    "category": "groceries",  # Map quick_commerce → groceries
+    "variations": ["blinkit", "BLINKIT", "Grofers"],
+    "avg_amount": 800,
+    "currency": "INR"
+}
+```
+
+## CATEGORY MAPPING:
+
+Gemini's Category → Our Category:
+- food_delivery → dining
+- quick_commerce → groceries
+- e_commerce → shopping
+- ride_hailing → transportation
+- pharmacy → healthcare
+- ott_platform → entertainment
+- fintech → utilities
+- travel_booking → travel
+
+## WHAT TO DO WITH GEMINI'S RESPONSE:
+
+1. Copy Gemini's full response
+2. Save it as: gemini_vendors_response.txt
+3. I'll help convert it to Python dict
+4. Update generate_expanded_vendors.py
+5. Re-train model with 150-200 vendors!
+
+## EXPECTED IMPROVEMENT:
+
+Current: 50 vendors, 2000 examples
+New: 150-200 vendors, 6000-8000 examples
+
+Training time: ~2-3 hours on RTX 5090
+Final model: indian-receipt-parser-v2.0
+
+================================================================================
